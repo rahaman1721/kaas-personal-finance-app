@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="KAAS — Offline Personal Finance" />
+</div>
+
 # 💰 KAAS — Private, Offline-First Personal Finance Tracker
 
 <div align="center">
