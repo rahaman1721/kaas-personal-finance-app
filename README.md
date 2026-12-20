@@ -276,14 +276,14 @@ npx cap open android
 **Languages:** Tamil · English · Hindi  
 
 - **Project Verified Impact (`kaas-personal-finance-app`):** 100% on-device personal finance tracker with Tesseract.js receipt OCR, interactive SVG expense breakdown charts, zero telemetry, 12/12 Vitest tests, and hardened dependency tree.
-- **Immediate Availability (`0` Days Notice):** Actively seeking full-time, hybrid, on-site, or remote roles:
+- **Career Transition — Immediate Joining (Currently Working):** Seeking a stronger **career growth opportunity** and ready for an **immediate / fast-track transition** across full-time, hybrid, on-site, or remote roles:
   - **Priority 1 (India):** **Chennai · Madurai · Coimbatore · Tamil Nadu · Bengaluru**
   - **Priority 2 (APAC):** **Singapore** *(Open to relocation / remote)*
   - **Priority 3 (GCC):** **Dubai (UAE) · Abu Dhabi · Saudi Arabia (Riyadh / Jeddah / KSA)**
 
 <div align="center">
 
-[![Immediate Joiner](https://img.shields.io/badge/Notice_Period-Immediate_Joiner_(0_Days)-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:rahaman171920@gmail.com)
+[![Career Switch](https://img.shields.io/badge/Career_Switch-Immediate_Transition-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:rahaman171920@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
 [![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
