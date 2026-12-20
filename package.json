@@ -36,7 +36,7 @@
     "@fontsource/ibm-plex-sans": "^5.2.0",
     "material-symbols": "^0.47.5",
     "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "react-dom": "^19.3.1",
     "tesseract.js": "^7.0.0"
   }
 }
