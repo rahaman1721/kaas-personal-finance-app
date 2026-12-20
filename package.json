@@ -23,20 +23,20 @@
     "vitest": "^5.0.4"
   },
   "dependencies": {
-    "@capacitor/android": "^8.5.2",
-    "@capacitor/app": "^8.0.0",
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/camera": "^8.2.4",
-    "@capacitor/cli": "^8.5.2",
-    "@capacitor/core": "^8.5.2",
-    "@capacitor/filesystem": "^8.0.0",
-    "@capacitor/local-notifications": "^8.3.1",
-    "@capacitor/share": "^8.0.0",
+    "@capacitor/camera": "^9.0.1",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/local-notifications": "^9.0.1",
+    "@capacitor/share": "^9.0.2",
     "@fontsource/ibm-plex-mono": "^5.2.0",
     "@fontsource/ibm-plex-sans": "^5.2.0",
-    "material-symbols": "^0.47.5",
+    "material-symbols": "^0.51.0",
     "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "react-dom": "^19.3.1",
     "tesseract.js": "^7.0.0"
   }
 }
