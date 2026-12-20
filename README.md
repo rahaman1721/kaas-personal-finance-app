@@ -294,8 +294,7 @@ npx cap open android
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#FrontendDeveloper #React19 #TypeScript #Capacitor #TesseractOCR #Vitest #FinTech #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #SaudiArabiaJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: FrontendDeveloper, React19, TypeScript, Capacitor, TesseractOCR, Vitest, FinTech, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, SaudiArabiaJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
